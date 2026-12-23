@@ -5,7 +5,7 @@ A full-stack **Java 21 + Spring Boot 3** personal finance web application with *
 ---
 
 ## Getting Started (Registration & Login)
-1. Start the application and open **http://localhost:8080** in your browser.
+1. Open the live FinSight application: https://finsight-nu-ten.vercel.app/
 2. Click **Create account** to register your user profile (stored securely in H2 with BCrypt password hashing).
 3. Sign in to manage transactions, budgets, savings goals, reports, and account settings.
 
